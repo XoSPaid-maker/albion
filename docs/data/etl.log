@@ -1,11 +1,11 @@
-# run 47116390663 · 2026-12-03 14:10:51 UTC · conclusión del ETL: success
-[etl] índice https://www.albion-online-data.com/database/: 15545 bytes en 0.5s
+# run 47411296866 · 2026-12-04 20:15:49 UTC · conclusión del ETL: success
+[etl] índice https://www.albion-online-data.com/database/: 15545 bytes en 0.4s
 [etl] https://www.albion-online-data.com/database/: 116 entradas; 5 db_backup; 77 market_history
-[etl]   db_backup: ('db_backup_2026-11-29T03_01_45.tgz', '29-Nov-2026 03:01', '247642066')
 [etl]   db_backup: ('db_backup_2026-11-30T03_01_41.tgz', '30-Nov-2026 03:01', '254840320')
 [etl]   db_backup: ('db_backup_2026-12-01T03_01_30.tgz', '01-Dec-2026 03:01', '251714869')
 [etl]   db_backup: ('db_backup_2026-12-02T03_01_22.tgz', '02-Dec-2026 03:01', '253190653')
 [etl]   db_backup: ('db_backup_2026-12-03T03_01_15.tgz', '03-Dec-2026 03:01', '253760630')
+[etl]   db_backup: ('db_backup_2026-12-04T03_01_09.tgz', '04-Dec-2026 03:01', '256994270')
 [etl]   market_history: ('market_history_2026_01.sql.gz', '27-Jul-2026 12:33', '49530135')
 [etl]   market_history: ('market_history_2026_02.sql.gz', '24-Aug-2026 03:09', '46906353')
 [etl]   market_history: ('market_history_2026_03.sql.gz', '01-Sep-2026 11:39', '49980453')
@@ -16,15 +16,15 @@
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   58G   87G  40% /
                total        used        free      shared  buff/cache   available
-Mem:           15982        1415       13651          46        1247       14566
+Mem:           15983        1420       13637          46        1256       14562
 Swap:           3071           0        3071
-[etl] descargando https://www.albion-online-data.com/database/db_backup_2026-12-03T03_01_15.tgz
-[etl] $ curl -fsSL --retry 3 --retry-delay 10 --connect-timeout 60 -A 'Mozilla/5.0 (X11; Linux x86_64) AlbionMarketIntel/1.0 (+github actions)' -o 'db_backup_2026-12-03T03_01_15.tgz' 'https://www.albion-online-data.com/database/db_backup_2026-12-03T03_01_15.tgz'
-[etl] descargado 242 MB en 65 s
+[etl] descargando https://www.albion-online-data.com/database/db_backup_2026-12-04T03_01_09.tgz
+[etl] $ curl -fsSL --retry 3 --retry-delay 10 --connect-timeout 60 -A 'Mozilla/5.0 (X11; Linux x86_64) AlbionMarketIntel/1.0 (+github actions)' -o 'db_backup_2026-12-04T03_01_09.tgz' 'https://www.albion-online-data.com/database/db_backup_2026-12-04T03_01_09.tgz'
+[etl] descargado 245 MB en 12 s
 [etl] $ df -h . || true
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   58G   87G  41% /
-[etl] miembros del tar: ['drwxr-xr-x root/root         0 2026-12-03 03:00 ./', '-rw-r--r-- root/root 1845383223 2026-12-03 03:00 ./backup_2026-12-03T03:00:22Z.sql'] ... total 2
+[etl] miembros del tar: ['drwxr-xr-x root/root         0 2026-12-04 03:00 ./', '-rw-r--r-- root/root 1868414151 2026-12-04 03:00 ./backup_2026-12-04T03:00:15Z.sql'] ... total 2
 [etl] sentencias CREATE TABLE:
 32:CREATE TABLE `ar_internal_metadata` (
 33-  `key` varchar(255) NOT NULL,
@@ -56,7 +56,7 @@ Filesystem      Size  Used Avail Use% Mounted on
 60-  `price` int(11) unsigned DEFAULT NULL,
 61-  PRIMARY KEY (`id`),
 62-  KEY `idx_gold_prices_timestamp` (`timestamp`)
-63-) ENGINE=InnoDB AUTO_INCREMENT=74113 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+63-) ENGINE=InnoDB AUTO_INCREMENT=74137 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 64-/*!40101 SET character_set_client = @saved_cs_client */;
 65-
 66---
@@ -86,7 +86,7 @@ Filesystem      Size  Used Avail Use% Mounted on
 94-  UNIQUE KEY `Main` (`item_id`,`quality`,`location`,`timestamp`,`aggregation`),
 95-  KEY `Simple` (`item_id`,`timestamp`,`aggregation`),
 96-  KEY `Aggregation` (`aggregation`,`timestamp`) USING BTREE
-97-) ENGINE=InnoDB AUTO_INCREMENT=1007264191 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+97-) ENGINE=InnoDB AUTO_INCREMENT=1007930042 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 98-/*!40101 SET character_set_client = @saved_cs_client */;
 99-
 100---
@@ -96,116 +96,116 @@ Filesystem      Size  Used Avail Use% Mounted on
 104-LOCK TABLES `market_history` WRITE;
 105-/*!40000 ALTER TABLE `market_history` DISABLE KEYS */;
 --
-1821:CREATE TABLE `market_orders` (
-1822-  `albion_id` bigint(20) unsigned NOT NULL,
-1823-  `item_id` varchar(255) DEFAULT NULL,
-1824-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
-1825-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
-1826-  `price` bigint(20) unsigned DEFAULT NULL,
-1827-  `initial_amount` int(11) unsigned DEFAULT NULL,
-1828-  `amount` int(11) unsigned DEFAULT NULL,
-1829-  `auction_type` varchar(255) DEFAULT NULL,
-1830-  `expires` timestamp NULL DEFAULT NULL,
-1831-  `location` smallint(5) unsigned NOT NULL,
-1832-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
-1833-  `created_at` timestamp NULL DEFAULT NULL,
-1834-  `updated_at` timestamp NULL DEFAULT NULL,
-1835-  `deleted_at` timestamp NULL DEFAULT NULL,
-1836-  `updated_at_bin` int(10) unsigned GENERATED ALWAYS AS (unix_timestamp(`updated_at`) DIV 300 * 300) STORED,
-1837-  PRIMARY KEY (`id`),
-1838-  UNIQUE KEY `uix_market_orders_albion_id` (`albion_id`),
-1839-  KEY `expired` (`deleted_at`,`expires`,`updated_at`),
-1840-  KEY `main` (`item_id`,`location`,`updated_at`,`deleted_at`),
-1841-  KEY `stats_bin` (`item_id`,`location`,`quality_level`,`auction_type`,`updated_at_bin`),
-1842-  KEY `orderbook` (`item_id`,`location`,`quality_level`,`auction_type`,`price`)
-1843-) ENGINE=InnoDB AUTO_INCREMENT=3303639360 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
-1844-/*!40101 SET character_set_client = @saved_cs_client */;
-1845-
+1833:CREATE TABLE `market_orders` (
+1834-  `albion_id` bigint(20) unsigned NOT NULL,
+1835-  `item_id` varchar(255) DEFAULT NULL,
+1836-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
+1837-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
+1838-  `price` bigint(20) unsigned DEFAULT NULL,
+1839-  `initial_amount` int(11) unsigned DEFAULT NULL,
+1840-  `amount` int(11) unsigned DEFAULT NULL,
+1841-  `auction_type` varchar(255) DEFAULT NULL,
+1842-  `expires` timestamp NULL DEFAULT NULL,
+1843-  `location` smallint(5) unsigned NOT NULL,
+1844-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+1845-  `created_at` timestamp NULL DEFAULT NULL,
+1846-  `updated_at` timestamp NULL DEFAULT NULL,
+1847-  `deleted_at` timestamp NULL DEFAULT NULL,
+1848-  `updated_at_bin` int(10) unsigned GENERATED ALWAYS AS (unix_timestamp(`updated_at`) DIV 300 * 300) STORED,
+1849-  PRIMARY KEY (`id`),
+1850-  UNIQUE KEY `uix_market_orders_albion_id` (`albion_id`),
+1851-  KEY `expired` (`deleted_at`,`expires`,`updated_at`),
+1852-  KEY `main` (`item_id`,`location`,`updated_at`,`deleted_at`),
+1853-  KEY `stats_bin` (`item_id`,`location`,`quality_level`,`auction_type`,`updated_at_bin`),
+1854-  KEY `orderbook` (`item_id`,`location`,`quality_level`,`auction_type`,`price`)
+1855-) ENGINE=InnoDB AUTO_INCREMENT=3304449583 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+1856-/*!40101 SET character_set_client = @saved_cs_client */;
+1857-
 --
-1938:CREATE TABLE `market_orders_expired` (
-1939-  `albion_id` bigint(20) unsigned NOT NULL,
-1940-  `item_id` varchar(255) DEFAULT NULL,
-1941-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
-1942-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
-1943-  `price` bigint(20) unsigned DEFAULT NULL,
-1944-  `initial_amount` int(11) unsigned DEFAULT NULL,
-1945-  `amount` int(11) unsigned DEFAULT NULL,
-1946-  `auction_type` varchar(255) DEFAULT NULL,
-1947-  `expires` timestamp NULL DEFAULT NULL,
-1948-  `location` smallint(5) unsigned NOT NULL,
-1949-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
-1950-  `created_at` timestamp NULL DEFAULT NULL,
-1951-  `updated_at` timestamp NULL DEFAULT NULL,
-1952-  `deleted_at` timestamp NULL DEFAULT NULL,
-1953-  PRIMARY KEY (`id`),
-1954-  UNIQUE KEY `uix_market_orders_expired_albion_id` (`albion_id`),
-1955-  KEY `updated_at_expired` (`updated_at`)
-1956-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci ROW_FORMAT=DYNAMIC;
-1957-/*!40101 SET character_set_client = @saved_cs_client */;
-1958-
-1959---
-1960--- Dumping data for table `market_orders_expired`
-1961---
-1962-
+1960:CREATE TABLE `market_orders_expired` (
+1961-  `albion_id` bigint(20) unsigned NOT NULL,
+1962-  `item_id` varchar(255) DEFAULT NULL,
+1963-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
+1964-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
+1965-  `price` bigint(20) unsigned DEFAULT NULL,
+1966-  `initial_amount` int(11) unsigned DEFAULT NULL,
+1967-  `amount` int(11) unsigned DEFAULT NULL,
+1968-  `auction_type` varchar(255) DEFAULT NULL,
+1969-  `expires` timestamp NULL DEFAULT NULL,
+1970-  `location` smallint(5) unsigned NOT NULL,
+1971-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+1972-  `created_at` timestamp NULL DEFAULT NULL,
+1973-  `updated_at` timestamp NULL DEFAULT NULL,
+1974-  `deleted_at` timestamp NULL DEFAULT NULL,
+1975-  PRIMARY KEY (`id`),
+1976-  UNIQUE KEY `uix_market_orders_expired_albion_id` (`albion_id`),
+1977-  KEY `updated_at_expired` (`updated_at`)
+1978-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci ROW_FORMAT=DYNAMIC;
+1979-/*!40101 SET character_set_client = @saved_cs_client */;
+1980-
+1981---
+1982--- Dumping data for table `market_orders_expired`
+1983---
+1984-
 --
-1974:CREATE TABLE `market_stats` (
-1975-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
-1976-  `item_id` varchar(255) NOT NULL,
-1977-  `location` smallint(5) unsigned NOT NULL,
-1978-  `price_min` bigint(20) unsigned DEFAULT NULL,
-1979-  `price_max` bigint(20) unsigned DEFAULT NULL,
-1980-  `price_avg` decimal(10,0) DEFAULT NULL,
-1981-  `timestamp` timestamp NULL DEFAULT NULL,
-1982-  PRIMARY KEY (`id`),
-1983-  UNIQUE KEY `item_id_location_timestamp_unique` (`item_id`,`location`,`timestamp`) USING BTREE,
-1984-  KEY `item_id` (`item_id`),
-1985-  KEY `location` (`location`),
-1986-  KEY `timestamp` (`timestamp`)
-1987-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
-1988-/*!40101 SET character_set_client = @saved_cs_client */;
-1989-
-1990---
-1991--- Dumping data for table `market_stats`
-1992---
-1993-
-1994-LOCK TABLES `market_stats` WRITE;
-1995-/*!40000 ALTER TABLE `market_stats` DISABLE KEYS */;
-1996-/*!40000 ALTER TABLE `market_stats` ENABLE KEYS */;
-1997-UNLOCK TABLES;
-1998-
---
-2005:CREATE TABLE `schema_migrations` (
-2006-  `version` varchar(255) NOT NULL,
-2007-  PRIMARY KEY (`version`)
-2008-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-2009-/*!40101 SET character_set_client = @saved_cs_client */;
-2010-
-2011---
-2012--- Dumping data for table `schema_migrations`
-2013---
-2014-
-2015-LOCK TABLES `schema_migrations` WRITE;
-2016-/*!40000 ALTER TABLE `schema_migrations` DISABLE KEYS */;
-2018-/*!40000 ALTER TABLE `schema_migrations` ENABLE KEYS */;
+1996:CREATE TABLE `market_stats` (
+1997-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+1998-  `item_id` varchar(255) NOT NULL,
+1999-  `location` smallint(5) unsigned NOT NULL,
+2000-  `price_min` bigint(20) unsigned DEFAULT NULL,
+2001-  `price_max` bigint(20) unsigned DEFAULT NULL,
+2002-  `price_avg` decimal(10,0) DEFAULT NULL,
+2003-  `timestamp` timestamp NULL DEFAULT NULL,
+2004-  PRIMARY KEY (`id`),
+2005-  UNIQUE KEY `item_id_location_timestamp_unique` (`item_id`,`location`,`timestamp`) USING BTREE,
+2006-  KEY `item_id` (`item_id`),
+2007-  KEY `location` (`location`),
+2008-  KEY `timestamp` (`timestamp`)
+2009-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+2010-/*!40101 SET character_set_client = @saved_cs_client */;
+2011-
+2012---
+2013--- Dumping data for table `market_stats`
+2014---
+2015-
+2016-LOCK TABLES `market_stats` WRITE;
+2017-/*!40000 ALTER TABLE `market_stats` DISABLE KEYS */;
+2018-/*!40000 ALTER TABLE `market_stats` ENABLE KEYS */;
 2019-UNLOCK TABLES;
-2020-/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
-2021-
-2022-/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
-2023-/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
-2024-/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
-2025-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
-2026-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
-2027-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
-2028-/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
-2029-
+2020-
+--
+2027:CREATE TABLE `schema_migrations` (
+2028-  `version` varchar(255) NOT NULL,
+2029-  PRIMARY KEY (`version`)
+2030-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+2031-/*!40101 SET character_set_client = @saved_cs_client */;
+2032-
+2033---
+2034--- Dumping data for table `schema_migrations`
+2035---
+2036-
+2037-LOCK TABLES `schema_migrations` WRITE;
+2038-/*!40000 ALTER TABLE `schema_migrations` DISABLE KEYS */;
+2040-/*!40000 ALTER TABLE `schema_migrations` ENABLE KEYS */;
+2041-UNLOCK TABLES;
+2042-/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+2043-
+2044-/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+2045-/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+2046-/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+2047-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+2048-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+2049-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+2050-/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+2051-
 
-[etl] primer INSERT de market_orders: INSERT INTO `market_orders` VALUES (9619405,'T7_ARMOR_GATHERER_WOOD@3',1,3,10106,1,1,'request','2027-01-03 01:34:33',3003,2040726971,'2025-02-01 13:21:13','2026-12-03 01:34:33',NULL,1796261400),(14355003,'T7_ARMOR_GATHERER_ORE@3',2,3,10106,1,1,'request','2027-01-03 01:34:33',3003,2040726972,'2025-02-01 13:21:13','2026-12-03 01:34:33',NULL,1796261400),(4735060,'T7_BACKPACK_GATHERER_ROCK@1',2,1,1263 | valores por fila: 15
+[etl] primer INSERT de market_orders: INSERT INTO `market_orders` VALUES (9619405,'T7_ARMOR_GATHERER_WOOD@3',1,3,10106,1,1,'request','2027-01-04 02:10:52',3003,2040726971,'2025-02-01 13:21:13','2026-12-04 02:10:52',NULL,1796350200),(14355003,'T7_ARMOR_GATHERER_ORE@3',2,3,10106,1,1,'request','2027-01-04 02:10:52',3003,2040726972,'2025-02-01 13:21:13','2026-12-04 02:10:52',NULL,1796350200),(4735060,'T7_BACKPACK_GATHERER_ROCK@1',2,1,1263 | valores por fila: 15
 [etl] $ mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp -e "SELECT VERSION(); SET GLOBAL innodb_flush_log_at_trx_commit=0; SET GLOBAL sync_binlog=0; SET GLOBAL max_allowed_packet=1073741824; SET GLOBAL time_zone='+00:00'; DROP DATABASE IF EXISTS albion; DROP DATABASE IF EXISTS aodp; CREATE DATABASE aodp CHARACTER SET utf8mb4;"
 mysql: [Warning] Using a password on the command line interface can be insecure.
 VERSION()
 8.4.13-0ubuntu0.26.04.2
-[etl] $ (echo 'SET sql_log_bin=0; SET unique_checks=0; SET foreign_key_checks=0; SET time_zone="+00:00";'; tar -xOzf 'db_backup_2026-12-03T03_01_15.tgz' './backup_2026-12-03T03:00:22Z.sql' | python3 /home/runner/work/albion/albion/etl/build_report.py --filter 15) | mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp --max_allowed_packet=1G --force aodp 2>&1 | grep -v 'password on the command line' | head -n 60
-[etl] carga terminada en 994 s
+[etl] $ (echo 'SET sql_log_bin=0; SET unique_checks=0; SET foreign_key_checks=0; SET time_zone="+00:00";'; tar -xOzf 'db_backup_2026-12-04T03_01_09.tgz' './backup_2026-12-04T03:00:15Z.sql' | python3 /home/runner/work/albion/albion/etl/build_report.py --filter 15) | mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp --max_allowed_packet=1G --force aodp 2>&1 | grep -v 'password on the command line' | head -n 60
+[etl] carga terminada en 770 s
 [etl] $ df -h . || true
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   65G   81G  45% /
@@ -214,8 +214,8 @@ Filesystem      Size  Used Avail Use% Mounted on
 TABLE_NAME	TABLE_ROWS	mb
 ar_internal_metadata	0	0
 gold_prices	73871	4
-market_history	20118864	1593
-market_orders	382116	40
+market_history	19679229	1569
+market_orders	482921	50
 market_orders_expired	0	0
 market_stats	0	0
 schema_migrations	0	0
@@ -225,9 +225,9 @@ schema_migrations	0	0
 [etl] tabla gold_prices [('id', 'bigint'), ('timestamp', 'timestamp'), ('price', 'int')]
 [etl]   filas~ 73871 muestra: ((1, datetime.datetime(2018, 1, 9, 23, 0), 6370000), (2, datetime.datetime(2018, 1, 9, 22, 0), 6420000), (3, datetime.datetime(2018, 1, 9, 21, 0), 6420000))
 [etl] tabla market_history [('id', 'bigint'), ('item_amount', 'bigint'), ('silver_amount', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('quality', 'tinyint'), ('timestamp', 'datetime'), ('aggregation', 'tinyint')]
-[etl]   filas~ 20118864 muestra: ((894576732, 1, 7050, 'T4_MAIN_ROCKMACE_KEEPER@2', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894579506, 1, 6014, 'T5_ARMOR_PLATE_SET1', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894582728, 1, 2003, 'T5_SHOES_CLOTH_KEEPER', 7, 1, datetime.datetime(2026, 6, 1, 0, 0), 6))
+[etl]   filas~ 19679229 muestra: ((894576732, 1, 7050, 'T4_MAIN_ROCKMACE_KEEPER@2', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894579506, 1, 6014, 'T5_ARMOR_PLATE_SET1', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894582728, 1, 2003, 'T5_SHOES_CLOTH_KEEPER', 7, 1, datetime.datetime(2026, 6, 1, 0, 0), 6))
 [etl] tabla market_orders [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp'), ('updated_at_bin', 'int')]
-[etl]   filas~ 382116 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 3, 1, 34, 33), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 3, 1, 34, 33), None, 1796261400), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 3, 1, 34, 33), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 3, 1, 34, 33), None, 1796261400), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 3, 1, 34, 33), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 3, 1, 34, 33), None, 1796261400))
+[etl]   filas~ 482921 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 4, 2, 10, 52), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 4, 2, 10, 52), None, 1796350200), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 4, 2, 10, 52), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 4, 2, 10, 52), None, 1796350200), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 4, 2, 10, 52), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 4, 2, 10, 52), None, 1796350200))
 [etl] tabla market_orders_expired [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp')]
 [etl]   filas~ 0 muestra: ()
 [etl] tabla market_stats [('id', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('price_min', 'bigint'), ('price_max', 'bigint'), ('price_avg', 'decimal'), ('timestamp', 'timestamp')]
@@ -235,27 +235,27 @@ schema_migrations	0	0
 [etl] tabla schema_migrations [('version', 'varchar')]
 [etl]   filas~ 0 muestra: (('20260704000001',), ('20260929050149',))
 [etl] mapeo historial: {'item': 'item_id', 'loc': 'location', 'ts': 'timestamp', 'amt': 'item_amount', 'sil': 'silver_amount', 'scale': 'aggregation', 'q': 'quality'}
-[etl] último timestamp historial: 2026-12-03 02:00:00
-[etl] niveles de agregación (últimos 30 d: nivel, filas, unidades, desde, hasta): ((1, 365503, Decimal('324805975'), datetime.datetime(2026, 11, 26, 3, 0), datetime.datetime(2026, 12, 3, 2, 0)), (6, 2223041, Decimal('1976981415'), datetime.datetime(2026, 11, 3, 6, 0), datetime.datetime(2026, 12, 3, 0, 0)))
+[etl] último timestamp historial: 2026-12-04 02:00:00
+[etl] niveles de agregación (últimos 30 d: nivel, filas, unidades, desde, hasta): ((1, 376724, Decimal('311946880'), datetime.datetime(2026, 11, 27, 3, 0), datetime.datetime(2026, 12, 4, 2, 0)), (6, 2256208, Decimal('2050805091'), datetime.datetime(2026, 11, 4, 6, 0), datetime.datetime(2026, 12, 4, 0, 0)))
 [etl] nivel de agregación elegido (más unidades cubiertas): 6
-[etl] localizaciones historial: ((3003, 532272), (1002, 498451), (4002, 413927), (2004, 274010), (7, 248642), (3008, 242915), (5003, 237399), (3005, 91831), (8, 13122), (2344, 10608), (4300, 9145), (2347, 3302), (1312, 1669), (4313, 1488), (4006, 1326), (1359, 1089), (1012, 1036), (2002, 1013), (3355, 840), (344, 830), (3344, 485), (4318, 460), (1339, 444), (4351, 376), (2336, 313), (3357, 255), (3306, 248), (349, 210), (3002, 209), (4, 175))
-[etl] escala de precios en market_history: mediana 88.7126 (56 valores) -> ÷1
-[etl] ítems con historial: 8082 | localizaciones descartadas: {'2344': 422, '8': 385, '4300': 180, '4313': 86, '1312': 63, '2347': 56, '1012': 54, '4006': 33, '3355': 20, '2002': 19, '4318': 18, '2336': 17, '344': 16, '1339': 15, '1359': 13}
+[etl] localizaciones historial: ((3003, 550266), (1002, 499969), (4002, 415757), (2004, 271302), (7, 247762), (3008, 244518), (5003, 242280), (3005, 106996), (4300, 14083), (8, 12490), (2344, 9962), (2347, 3138), (4006, 2884), (1312, 1936), (4313, 1364), (2002, 961), (1012, 875), (4, 872), (3355, 794), (344, 788), (1359, 750), (3344, 469), (1339, 459), (4318, 433), (4351, 329), (2336, 262), (3306, 224), (3357, 224), (349, 181), (3002, 180))
+[etl] escala de precios en market_history: mediana 86.0145 (58 valores) -> ÷1
+[etl] ítems con historial: 8087 | localizaciones descartadas: {'2344': 417, '4300': 407, '8': 378, '4313': 85, '1312': 62, '2347': 56, '1012': 51, '4006': 38, '3355': 20, '2002': 19, '4318': 18, '2336': 17, '344': 16, '1339': 15, '4': 14}
 [etl] mapeo órdenes: {'item': 'item_id', 'loc': 'location', 'price': 'price', 'type': 'auction_type', 'upd': 'updated_at', 'q': 'quality_level', 'exp': 'expires'}
-[etl] órdenes: 505492 última actualización: 2026-12-03 03:00:20
-[etl] tipos de orden: (('offer', 416864), ('request', 88628))
-[etl] escala de precios en market_orders: mediana 84.0 (2869 valores) -> ÷1
-[etl] precios actuales cargados: 15991
+[etl] órdenes: 575435 última actualización: 2026-12-04 03:00:14
+[etl] tipos de orden: (('offer', 461913), ('request', 113522))
+[etl] escala de precios en market_orders: mediana 92.0 (2926 valores) -> ÷1
+[etl] precios actuales cargados: 17876
 [etl] escrito docs/data/latest.json docs/data/market.json docs/data/report.md
-[names] 2923 nombres de 3193 ítems -> docs/data/names.json
+[names] 2902 nombres de 3172 ítems -> docs/data/names.json
 [...]
-[etl] índice https://www.albion-online-data.com/database/: 15545 bytes en 0.5s
+[etl] índice https://www.albion-online-data.com/database/: 15545 bytes en 0.4s
 [etl] https://www.albion-online-data.com/database/: 116 entradas; 5 db_backup; 77 market_history
-[etl]   db_backup: ('db_backup_2026-11-29T03_01_45.tgz', '29-Nov-2026 03:01', '247642066')
 [etl]   db_backup: ('db_backup_2026-11-30T03_01_41.tgz', '30-Nov-2026 03:01', '254840320')
 [etl]   db_backup: ('db_backup_2026-12-01T03_01_30.tgz', '01-Dec-2026 03:01', '251714869')
 [etl]   db_backup: ('db_backup_2026-12-02T03_01_22.tgz', '02-Dec-2026 03:01', '253190653')
 [etl]   db_backup: ('db_backup_2026-12-03T03_01_15.tgz', '03-Dec-2026 03:01', '253760630')
+[etl]   db_backup: ('db_backup_2026-12-04T03_01_09.tgz', '04-Dec-2026 03:01', '256994270')
 [etl]   market_history: ('market_history_2026_01.sql.gz', '27-Jul-2026 12:33', '49530135')
 [etl]   market_history: ('market_history_2026_02.sql.gz', '24-Aug-2026 03:09', '46906353')
 [etl]   market_history: ('market_history_2026_03.sql.gz', '01-Sep-2026 11:39', '49980453')
@@ -266,15 +266,15 @@ schema_migrations	0	0
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   58G   87G  40% /
                total        used        free      shared  buff/cache   available
-Mem:           15982        1415       13651          46        1247       14566
+Mem:           15983        1420       13637          46        1256       14562
 Swap:           3071           0        3071
-[etl] descargando https://www.albion-online-data.com/database/db_backup_2026-12-03T03_01_15.tgz
-[etl] $ curl -fsSL --retry 3 --retry-delay 10 --connect-timeout 60 -A 'Mozilla/5.0 (X11; Linux x86_64) AlbionMarketIntel/1.0 (+github actions)' -o 'db_backup_2026-12-03T03_01_15.tgz' 'https://www.albion-online-data.com/database/db_backup_2026-12-03T03_01_15.tgz'
-[etl] descargado 242 MB en 65 s
+[etl] descargando https://www.albion-online-data.com/database/db_backup_2026-12-04T03_01_09.tgz
+[etl] $ curl -fsSL --retry 3 --retry-delay 10 --connect-timeout 60 -A 'Mozilla/5.0 (X11; Linux x86_64) AlbionMarketIntel/1.0 (+github actions)' -o 'db_backup_2026-12-04T03_01_09.tgz' 'https://www.albion-online-data.com/database/db_backup_2026-12-04T03_01_09.tgz'
+[etl] descargado 245 MB en 12 s
 [etl] $ df -h . || true
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   58G   87G  41% /
-[etl] miembros del tar: ['drwxr-xr-x root/root         0 2026-12-03 03:00 ./', '-rw-r--r-- root/root 1845383223 2026-12-03 03:00 ./backup_2026-12-03T03:00:22Z.sql'] ... total 2
+[etl] miembros del tar: ['drwxr-xr-x root/root         0 2026-12-04 03:00 ./', '-rw-r--r-- root/root 1868414151 2026-12-04 03:00 ./backup_2026-12-04T03:00:15Z.sql'] ... total 2
 [etl] sentencias CREATE TABLE:
 32:CREATE TABLE `ar_internal_metadata` (
 33-  `key` varchar(255) NOT NULL,
@@ -306,7 +306,7 @@ Filesystem      Size  Used Avail Use% Mounted on
 60-  `price` int(11) unsigned DEFAULT NULL,
 61-  PRIMARY KEY (`id`),
 62-  KEY `idx_gold_prices_timestamp` (`timestamp`)
-63-) ENGINE=InnoDB AUTO_INCREMENT=74113 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+63-) ENGINE=InnoDB AUTO_INCREMENT=74137 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 64-/*!40101 SET character_set_client = @saved_cs_client */;
 65-
 66---
@@ -336,7 +336,7 @@ Filesystem      Size  Used Avail Use% Mounted on
 94-  UNIQUE KEY `Main` (`item_id`,`quality`,`location`,`timestamp`,`aggregation`),
 95-  KEY `Simple` (`item_id`,`timestamp`,`aggregation`),
 96-  KEY `Aggregation` (`aggregation`,`timestamp`) USING BTREE
-97-) ENGINE=InnoDB AUTO_INCREMENT=1007264191 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+97-) ENGINE=InnoDB AUTO_INCREMENT=1007930042 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 98-/*!40101 SET character_set_client = @saved_cs_client */;
 99-
 100---
@@ -346,116 +346,116 @@ Filesystem      Size  Used Avail Use% Mounted on
 104-LOCK TABLES `market_history` WRITE;
 105-/*!40000 ALTER TABLE `market_history` DISABLE KEYS */;
 --
-1821:CREATE TABLE `market_orders` (
-1822-  `albion_id` bigint(20) unsigned NOT NULL,
-1823-  `item_id` varchar(255) DEFAULT NULL,
-1824-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
-1825-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
-1826-  `price` bigint(20) unsigned DEFAULT NULL,
-1827-  `initial_amount` int(11) unsigned DEFAULT NULL,
-1828-  `amount` int(11) unsigned DEFAULT NULL,
-1829-  `auction_type` varchar(255) DEFAULT NULL,
-1830-  `expires` timestamp NULL DEFAULT NULL,
-1831-  `location` smallint(5) unsigned NOT NULL,
-1832-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
-1833-  `created_at` timestamp NULL DEFAULT NULL,
-1834-  `updated_at` timestamp NULL DEFAULT NULL,
-1835-  `deleted_at` timestamp NULL DEFAULT NULL,
-1836-  `updated_at_bin` int(10) unsigned GENERATED ALWAYS AS (unix_timestamp(`updated_at`) DIV 300 * 300) STORED,
-1837-  PRIMARY KEY (`id`),
-1838-  UNIQUE KEY `uix_market_orders_albion_id` (`albion_id`),
-1839-  KEY `expired` (`deleted_at`,`expires`,`updated_at`),
-1840-  KEY `main` (`item_id`,`location`,`updated_at`,`deleted_at`),
-1841-  KEY `stats_bin` (`item_id`,`location`,`quality_level`,`auction_type`,`updated_at_bin`),
-1842-  KEY `orderbook` (`item_id`,`location`,`quality_level`,`auction_type`,`price`)
-1843-) ENGINE=InnoDB AUTO_INCREMENT=3303639360 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
-1844-/*!40101 SET character_set_client = @saved_cs_client */;
-1845-
+1833:CREATE TABLE `market_orders` (
+1834-  `albion_id` bigint(20) unsigned NOT NULL,
+1835-  `item_id` varchar(255) DEFAULT NULL,
+1836-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
+1837-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
+1838-  `price` bigint(20) unsigned DEFAULT NULL,
+1839-  `initial_amount` int(11) unsigned DEFAULT NULL,
+1840-  `amount` int(11) unsigned DEFAULT NULL,
+1841-  `auction_type` varchar(255) DEFAULT NULL,
+1842-  `expires` timestamp NULL DEFAULT NULL,
+1843-  `location` smallint(5) unsigned NOT NULL,
+1844-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+1845-  `created_at` timestamp NULL DEFAULT NULL,
+1846-  `updated_at` timestamp NULL DEFAULT NULL,
+1847-  `deleted_at` timestamp NULL DEFAULT NULL,
+1848-  `updated_at_bin` int(10) unsigned GENERATED ALWAYS AS (unix_timestamp(`updated_at`) DIV 300 * 300) STORED,
+1849-  PRIMARY KEY (`id`),
+1850-  UNIQUE KEY `uix_market_orders_albion_id` (`albion_id`),
+1851-  KEY `expired` (`deleted_at`,`expires`,`updated_at`),
+1852-  KEY `main` (`item_id`,`location`,`updated_at`,`deleted_at`),
+1853-  KEY `stats_bin` (`item_id`,`location`,`quality_level`,`auction_type`,`updated_at_bin`),
+1854-  KEY `orderbook` (`item_id`,`location`,`quality_level`,`auction_type`,`price`)
+1855-) ENGINE=InnoDB AUTO_INCREMENT=3304449583 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+1856-/*!40101 SET character_set_client = @saved_cs_client */;
+1857-
 --
-1938:CREATE TABLE `market_orders_expired` (
-1939-  `albion_id` bigint(20) unsigned NOT NULL,
-1940-  `item_id` varchar(255) DEFAULT NULL,
-1941-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
-1942-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
-1943-  `price` bigint(20) unsigned DEFAULT NULL,
-1944-  `initial_amount` int(11) unsigned DEFAULT NULL,
-1945-  `amount` int(11) unsigned DEFAULT NULL,
-1946-  `auction_type` varchar(255) DEFAULT NULL,
-1947-  `expires` timestamp NULL DEFAULT NULL,
-1948-  `location` smallint(5) unsigned NOT NULL,
-1949-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
-1950-  `created_at` timestamp NULL DEFAULT NULL,
-1951-  `updated_at` timestamp NULL DEFAULT NULL,
-1952-  `deleted_at` timestamp NULL DEFAULT NULL,
-1953-  PRIMARY KEY (`id`),
-1954-  UNIQUE KEY `uix_market_orders_expired_albion_id` (`albion_id`),
-1955-  KEY `updated_at_expired` (`updated_at`)
-1956-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci ROW_FORMAT=DYNAMIC;
-1957-/*!40101 SET character_set_client = @saved_cs_client */;
-1958-
-1959---
-1960--- Dumping data for table `market_orders_expired`
-1961---
-1962-
+1960:CREATE TABLE `market_orders_expired` (
+1961-  `albion_id` bigint(20) unsigned NOT NULL,
+1962-  `item_id` varchar(255) DEFAULT NULL,
+1963-  `quality_level` tinyint(3) unsigned DEFAULT NULL,
+1964-  `enchantment_level` tinyint(3) unsigned DEFAULT NULL,
+1965-  `price` bigint(20) unsigned DEFAULT NULL,
+1966-  `initial_amount` int(11) unsigned DEFAULT NULL,
+1967-  `amount` int(11) unsigned DEFAULT NULL,
+1968-  `auction_type` varchar(255) DEFAULT NULL,
+1969-  `expires` timestamp NULL DEFAULT NULL,
+1970-  `location` smallint(5) unsigned NOT NULL,
+1971-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+1972-  `created_at` timestamp NULL DEFAULT NULL,
+1973-  `updated_at` timestamp NULL DEFAULT NULL,
+1974-  `deleted_at` timestamp NULL DEFAULT NULL,
+1975-  PRIMARY KEY (`id`),
+1976-  UNIQUE KEY `uix_market_orders_expired_albion_id` (`albion_id`),
+1977-  KEY `updated_at_expired` (`updated_at`)
+1978-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci ROW_FORMAT=DYNAMIC;
+1979-/*!40101 SET character_set_client = @saved_cs_client */;
+1980-
+1981---
+1982--- Dumping data for table `market_orders_expired`
+1983---
+1984-
 --
-1974:CREATE TABLE `market_stats` (
-1975-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
-1976-  `item_id` varchar(255) NOT NULL,
-1977-  `location` smallint(5) unsigned NOT NULL,
-1978-  `price_min` bigint(20) unsigned DEFAULT NULL,
-1979-  `price_max` bigint(20) unsigned DEFAULT NULL,
-1980-  `price_avg` decimal(10,0) DEFAULT NULL,
-1981-  `timestamp` timestamp NULL DEFAULT NULL,
-1982-  PRIMARY KEY (`id`),
-1983-  UNIQUE KEY `item_id_location_timestamp_unique` (`item_id`,`location`,`timestamp`) USING BTREE,
-1984-  KEY `item_id` (`item_id`),
-1985-  KEY `location` (`location`),
-1986-  KEY `timestamp` (`timestamp`)
-1987-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
-1988-/*!40101 SET character_set_client = @saved_cs_client */;
-1989-
-1990---
-1991--- Dumping data for table `market_stats`
-1992---
-1993-
-1994-LOCK TABLES `market_stats` WRITE;
-1995-/*!40000 ALTER TABLE `market_stats` DISABLE KEYS */;
-1996-/*!40000 ALTER TABLE `market_stats` ENABLE KEYS */;
-1997-UNLOCK TABLES;
-1998-
---
-2005:CREATE TABLE `schema_migrations` (
-2006-  `version` varchar(255) NOT NULL,
-2007-  PRIMARY KEY (`version`)
-2008-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-2009-/*!40101 SET character_set_client = @saved_cs_client */;
-2010-
-2011---
-2012--- Dumping data for table `schema_migrations`
-2013---
-2014-
-2015-LOCK TABLES `schema_migrations` WRITE;
-2016-/*!40000 ALTER TABLE `schema_migrations` DISABLE KEYS */;
-2018-/*!40000 ALTER TABLE `schema_migrations` ENABLE KEYS */;
+1996:CREATE TABLE `market_stats` (
+1997-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+1998-  `item_id` varchar(255) NOT NULL,
+1999-  `location` smallint(5) unsigned NOT NULL,
+2000-  `price_min` bigint(20) unsigned DEFAULT NULL,
+2001-  `price_max` bigint(20) unsigned DEFAULT NULL,
+2002-  `price_avg` decimal(10,0) DEFAULT NULL,
+2003-  `timestamp` timestamp NULL DEFAULT NULL,
+2004-  PRIMARY KEY (`id`),
+2005-  UNIQUE KEY `item_id_location_timestamp_unique` (`item_id`,`location`,`timestamp`) USING BTREE,
+2006-  KEY `item_id` (`item_id`),
+2007-  KEY `location` (`location`),
+2008-  KEY `timestamp` (`timestamp`)
+2009-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+2010-/*!40101 SET character_set_client = @saved_cs_client */;
+2011-
+2012---
+2013--- Dumping data for table `market_stats`
+2014---
+2015-
+2016-LOCK TABLES `market_stats` WRITE;
+2017-/*!40000 ALTER TABLE `market_stats` DISABLE KEYS */;
+2018-/*!40000 ALTER TABLE `market_stats` ENABLE KEYS */;
 2019-UNLOCK TABLES;
-2020-/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
-2021-
-2022-/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
-2023-/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
-2024-/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
-2025-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
-2026-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
-2027-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
-2028-/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
-2029-
+2020-
+--
+2027:CREATE TABLE `schema_migrations` (
+2028-  `version` varchar(255) NOT NULL,
+2029-  PRIMARY KEY (`version`)
+2030-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+2031-/*!40101 SET character_set_client = @saved_cs_client */;
+2032-
+2033---
+2034--- Dumping data for table `schema_migrations`
+2035---
+2036-
+2037-LOCK TABLES `schema_migrations` WRITE;
+2038-/*!40000 ALTER TABLE `schema_migrations` DISABLE KEYS */;
+2040-/*!40000 ALTER TABLE `schema_migrations` ENABLE KEYS */;
+2041-UNLOCK TABLES;
+2042-/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+2043-
+2044-/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+2045-/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+2046-/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+2047-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+2048-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+2049-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+2050-/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+2051-
 
-[etl] primer INSERT de market_orders: INSERT INTO `market_orders` VALUES (9619405,'T7_ARMOR_GATHERER_WOOD@3',1,3,10106,1,1,'request','2027-01-03 01:34:33',3003,2040726971,'2025-02-01 13:21:13','2026-12-03 01:34:33',NULL,1796261400),(14355003,'T7_ARMOR_GATHERER_ORE@3',2,3,10106,1,1,'request','2027-01-03 01:34:33',3003,2040726972,'2025-02-01 13:21:13','2026-12-03 01:34:33',NULL,1796261400),(4735060,'T7_BACKPACK_GATHERER_ROCK@1',2,1,1263 | valores por fila: 15
+[etl] primer INSERT de market_orders: INSERT INTO `market_orders` VALUES (9619405,'T7_ARMOR_GATHERER_WOOD@3',1,3,10106,1,1,'request','2027-01-04 02:10:52',3003,2040726971,'2025-02-01 13:21:13','2026-12-04 02:10:52',NULL,1796350200),(14355003,'T7_ARMOR_GATHERER_ORE@3',2,3,10106,1,1,'request','2027-01-04 02:10:52',3003,2040726972,'2025-02-01 13:21:13','2026-12-04 02:10:52',NULL,1796350200),(4735060,'T7_BACKPACK_GATHERER_ROCK@1',2,1,1263 | valores por fila: 15
 [etl] $ mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp -e "SELECT VERSION(); SET GLOBAL innodb_flush_log_at_trx_commit=0; SET GLOBAL sync_binlog=0; SET GLOBAL max_allowed_packet=1073741824; SET GLOBAL time_zone='+00:00'; DROP DATABASE IF EXISTS albion; DROP DATABASE IF EXISTS aodp; CREATE DATABASE aodp CHARACTER SET utf8mb4;"
 mysql: [Warning] Using a password on the command line interface can be insecure.
 VERSION()
 8.4.13-0ubuntu0.26.04.2
-[etl] $ (echo 'SET sql_log_bin=0; SET unique_checks=0; SET foreign_key_checks=0; SET time_zone="+00:00";'; tar -xOzf 'db_backup_2026-12-03T03_01_15.tgz' './backup_2026-12-03T03:00:22Z.sql' | python3 /home/runner/work/albion/albion/etl/build_report.py --filter 15) | mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp --max_allowed_packet=1G --force aodp 2>&1 | grep -v 'password on the command line' | head -n 60
-[etl] carga terminada en 994 s
+[etl] $ (echo 'SET sql_log_bin=0; SET unique_checks=0; SET foreign_key_checks=0; SET time_zone="+00:00";'; tar -xOzf 'db_backup_2026-12-04T03_01_09.tgz' './backup_2026-12-04T03:00:15Z.sql' | python3 /home/runner/work/albion/albion/etl/build_report.py --filter 15) | mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp --max_allowed_packet=1G --force aodp 2>&1 | grep -v 'password on the command line' | head -n 60
+[etl] carga terminada en 770 s
 [etl] $ df -h . || true
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   65G   81G  45% /
@@ -464,8 +464,8 @@ Filesystem      Size  Used Avail Use% Mounted on
 TABLE_NAME	TABLE_ROWS	mb
 ar_internal_metadata	0	0
 gold_prices	73871	4
-market_history	20118864	1593
-market_orders	382116	40
+market_history	19679229	1569
+market_orders	482921	50
 market_orders_expired	0	0
 market_stats	0	0
 schema_migrations	0	0
@@ -475,9 +475,9 @@ schema_migrations	0	0
 [etl] tabla gold_prices [('id', 'bigint'), ('timestamp', 'timestamp'), ('price', 'int')]
 [etl]   filas~ 73871 muestra: ((1, datetime.datetime(2018, 1, 9, 23, 0), 6370000), (2, datetime.datetime(2018, 1, 9, 22, 0), 6420000), (3, datetime.datetime(2018, 1, 9, 21, 0), 6420000))
 [etl] tabla market_history [('id', 'bigint'), ('item_amount', 'bigint'), ('silver_amount', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('quality', 'tinyint'), ('timestamp', 'datetime'), ('aggregation', 'tinyint')]
-[etl]   filas~ 20118864 muestra: ((894576732, 1, 7050, 'T4_MAIN_ROCKMACE_KEEPER@2', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894579506, 1, 6014, 'T5_ARMOR_PLATE_SET1', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894582728, 1, 2003, 'T5_SHOES_CLOTH_KEEPER', 7, 1, datetime.datetime(2026, 6, 1, 0, 0), 6))
+[etl]   filas~ 19679229 muestra: ((894576732, 1, 7050, 'T4_MAIN_ROCKMACE_KEEPER@2', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894579506, 1, 6014, 'T5_ARMOR_PLATE_SET1', 5003, 2, datetime.datetime(2026, 6, 1, 0, 0), 6), (894582728, 1, 2003, 'T5_SHOES_CLOTH_KEEPER', 7, 1, datetime.datetime(2026, 6, 1, 0, 0), 6))
 [etl] tabla market_orders [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp'), ('updated_at_bin', 'int')]
-[etl]   filas~ 382116 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 3, 1, 34, 33), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 3, 1, 34, 33), None, 1796261400), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 3, 1, 34, 33), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 3, 1, 34, 33), None, 1796261400), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 3, 1, 34, 33), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 3, 1, 34, 33), None, 1796261400))
+[etl]   filas~ 482921 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 4, 2, 10, 52), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 4, 2, 10, 52), None, 1796350200), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 4, 2, 10, 52), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 4, 2, 10, 52), None, 1796350200), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 4, 2, 10, 52), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 4, 2, 10, 52), None, 1796350200))
 [etl] tabla market_orders_expired [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp')]
 [etl]   filas~ 0 muestra: ()
 [etl] tabla market_stats [('id', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('price_min', 'bigint'), ('price_max', 'bigint'), ('price_avg', 'decimal'), ('timestamp', 'timestamp')]
@@ -485,16 +485,16 @@ schema_migrations	0	0
 [etl] tabla schema_migrations [('version', 'varchar')]
 [etl]   filas~ 0 muestra: (('20260704000001',), ('20260929050149',))
 [etl] mapeo historial: {'item': 'item_id', 'loc': 'location', 'ts': 'timestamp', 'amt': 'item_amount', 'sil': 'silver_amount', 'scale': 'aggregation', 'q': 'quality'}
-[etl] último timestamp historial: 2026-12-03 02:00:00
-[etl] niveles de agregación (últimos 30 d: nivel, filas, unidades, desde, hasta): ((1, 365503, Decimal('324805975'), datetime.datetime(2026, 11, 26, 3, 0), datetime.datetime(2026, 12, 3, 2, 0)), (6, 2223041, Decimal('1976981415'), datetime.datetime(2026, 11, 3, 6, 0), datetime.datetime(2026, 12, 3, 0, 0)))
+[etl] último timestamp historial: 2026-12-04 02:00:00
+[etl] niveles de agregación (últimos 30 d: nivel, filas, unidades, desde, hasta): ((1, 376724, Decimal('311946880'), datetime.datetime(2026, 11, 27, 3, 0), datetime.datetime(2026, 12, 4, 2, 0)), (6, 2256208, Decimal('2050805091'), datetime.datetime(2026, 11, 4, 6, 0), datetime.datetime(2026, 12, 4, 0, 0)))
 [etl] nivel de agregación elegido (más unidades cubiertas): 6
-[etl] localizaciones historial: ((3003, 532272), (1002, 498451), (4002, 413927), (2004, 274010), (7, 248642), (3008, 242915), (5003, 237399), (3005, 91831), (8, 13122), (2344, 10608), (4300, 9145), (2347, 3302), (1312, 1669), (4313, 1488), (4006, 1326), (1359, 1089), (1012, 1036), (2002, 1013), (3355, 840), (344, 830), (3344, 485), (4318, 460), (1339, 444), (4351, 376), (2336, 313), (3357, 255), (3306, 248), (349, 210), (3002, 209), (4, 175))
-[etl] escala de precios en market_history: mediana 88.7126 (56 valores) -> ÷1
-[etl] ítems con historial: 8082 | localizaciones descartadas: {'2344': 422, '8': 385, '4300': 180, '4313': 86, '1312': 63, '2347': 56, '1012': 54, '4006': 33, '3355': 20, '2002': 19, '4318': 18, '2336': 17, '344': 16, '1339': 15, '1359': 13}
+[etl] localizaciones historial: ((3003, 550266), (1002, 499969), (4002, 415757), (2004, 271302), (7, 247762), (3008, 244518), (5003, 242280), (3005, 106996), (4300, 14083), (8, 12490), (2344, 9962), (2347, 3138), (4006, 2884), (1312, 1936), (4313, 1364), (2002, 961), (1012, 875), (4, 872), (3355, 794), (344, 788), (1359, 750), (3344, 469), (1339, 459), (4318, 433), (4351, 329), (2336, 262), (3306, 224), (3357, 224), (349, 181), (3002, 180))
+[etl] escala de precios en market_history: mediana 86.0145 (58 valores) -> ÷1
+[etl] ítems con historial: 8087 | localizaciones descartadas: {'2344': 417, '4300': 407, '8': 378, '4313': 85, '1312': 62, '2347': 56, '1012': 51, '4006': 38, '3355': 20, '2002': 19, '4318': 18, '2336': 17, '344': 16, '1339': 15, '4': 14}
 [etl] mapeo órdenes: {'item': 'item_id', 'loc': 'location', 'price': 'price', 'type': 'auction_type', 'upd': 'updated_at', 'q': 'quality_level', 'exp': 'expires'}
-[etl] órdenes: 505492 última actualización: 2026-12-03 03:00:20
-[etl] tipos de orden: (('offer', 416864), ('request', 88628))
-[etl] escala de precios en market_orders: mediana 84.0 (2869 valores) -> ÷1
-[etl] precios actuales cargados: 15991
+[etl] órdenes: 575435 última actualización: 2026-12-04 03:00:14
+[etl] tipos de orden: (('offer', 461913), ('request', 113522))
+[etl] escala de precios en market_orders: mediana 92.0 (2926 valores) -> ÷1
+[etl] precios actuales cargados: 17876
 [etl] escrito docs/data/latest.json docs/data/market.json docs/data/report.md
-[names] 2923 nombres de 3193 ítems -> docs/data/names.json
+[names] 2902 nombres de 3172 ítems -> docs/data/names.json
