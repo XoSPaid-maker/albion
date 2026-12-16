@@ -1,5 +1,5 @@
-# run 49723103330 · 2026-12-16 05:19:12 UTC · conclusión del ETL: success
-[etl] índice https://www.albion-online-data.com/database/: 15541 bytes en 0.8s
+# run 49895197517 · 2026-12-16 20:46:01 UTC · conclusión del ETL: success
+[etl] índice https://www.albion-online-data.com/database/: 15541 bytes en 0.5s
 [etl] https://www.albion-online-data.com/database/: 116 entradas; 4 db_backup; 78 market_history
 [etl]   db_backup: ('db_backup_2026-12-13T03_00_59.tgz', '13-Dec-2026 03:00', '218820767')
 [etl]   db_backup: ('db_backup_2026-12-14T03_00_56.tgz', '14-Dec-2026 03:00', '222377983')
@@ -12,17 +12,17 @@
 [etl]   market_history: ('market_history_2026_06.sql.gz', '09-Dec-2026 12:26', '50543531')
 [etl]   otros: [('../', '', ''), ('backup/', '18-May-2024 14:27', '-'), ('%21README.txt', '18-May-2024 14:27', '933'), ('monthly_db_backup_2023-03.tgz', '18-May-2024 14:27', '1451631634'), ('monthly_db_backup_2023-04.tgz', '18-May-2024 14:27', '337674879'), ('monthly_db_backup_2023-05.tgz', '18-May-2024 14:27', '325744672'), ('monthly_db_backup_2023-06.tgz', '18-May-2024 14:27', '374976213'), ('monthly_db_backup_2023-07.tgz', '18-May-2024 14:27', '444488990'), ('monthly_db_backup_2023-08.tgz', '18-May-2024 14:27', '435653920'), ('monthly_db_backup_2023-09.tgz', '18-May-2024 14:27', '443617898'), ('monthly_db_backup_2023-10.tgz', '18-May-2024 14:27', '401605669'), ('monthly_db_backup_2023-11.tgz', '18-May-2024 14:27', '497230855'), ('monthly_db_backup_2024-01.tgz', '18-May-2024 14:27', '472581294'), ('monthly_db_backup_2024-02.tgz', '18-May-2024 14:27', '491627155'), ('monthly_db_backup_2024-04.tgz', '18-May-2024 14:27', '456789957')]
 [etl] $ df -h . && free -m || true
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   55G   91G  38% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   58G   87G  40% /
                total        used        free      shared  buff/cache   available
-Mem:           15700        1430       13474          46        1116       14270
+Mem:           15983        1559       13615          46        1136       14423
 Swap:           3071           0        3071
 [etl] descargando https://www.albion-online-data.com/database/db_backup_2026-12-16T03_01_25.tgz
 [etl] $ curl -fsSL --retry 3 --retry-delay 10 --connect-timeout 60 -A 'Mozilla/5.0 (X11; Linux x86_64) AlbionMarketIntel/1.0 (+github actions)' -o 'db_backup_2026-12-16T03_01_25.tgz' 'https://www.albion-online-data.com/database/db_backup_2026-12-16T03_01_25.tgz'
-[etl] descargado 211 MB en 15 s
+[etl] descargado 211 MB en 14 s
 [etl] $ df -h . || true
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   55G   91G  38% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   58G   87G  41% /
 [etl] miembros del tar: ['drwxr-xr-x root/root         0 2026-12-16 03:00 ./', '-rw-r--r-- root/root 1612781987 2026-12-16 03:00 ./backup_2026-12-16T03:00:39Z.sql'] ... total 2
 [etl] sentencias CREATE TABLE:
 32:CREATE TABLE `ar_internal_metadata` (
@@ -204,17 +204,17 @@ mysql: [Warning] Using a password on the command line interface can be insecure.
 VERSION()
 8.4.13-0ubuntu0.26.04.2
 [etl] $ (echo 'SET sql_log_bin=0; SET unique_checks=0; SET foreign_key_checks=0; SET time_zone="+00:00";'; tar -xOzf 'db_backup_2026-12-16T03_01_25.tgz' './backup_2026-12-16T03:00:39Z.sql' | python3 /home/runner/work/albion/albion/etl/build_report.py --filter 15) | mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp --max_allowed_packet=1G --force aodp 2>&1 | grep -v 'password on the command line' | head -n 60
-[etl] carga terminada en 384 s
+[etl] carga terminada en 652 s
 [etl] $ df -h . || true
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   60G   85G  42% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   64G   82G  44% /
 [etl] base de datos con las tablas: albion
 [etl] tablas y filas:
 TABLE_NAME	TABLE_ROWS	mb
 ar_internal_metadata	0	0
 gold_prices	73871	4
-market_history	16559607	1299
-market_orders	544670	57
+market_history	17078736	1324
+market_orders	471433	50
 market_orders_expired	0	0
 market_stats	0	0
 schema_migrations	0	0
@@ -224,9 +224,9 @@ schema_migrations	0	0
 [etl] tabla gold_prices [('id', 'bigint'), ('timestamp', 'timestamp'), ('price', 'int')]
 [etl]   filas~ 73871 muestra: ((1, datetime.datetime(2018, 1, 9, 23, 0), 6370000), (2, datetime.datetime(2018, 1, 9, 22, 0), 6420000), (3, datetime.datetime(2018, 1, 9, 21, 0), 6420000))
 [etl] tabla market_history [('id', 'bigint'), ('item_amount', 'bigint'), ('silver_amount', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('quality', 'tinyint'), ('timestamp', 'datetime'), ('aggregation', 'tinyint')]
-[etl]   filas~ 16559607 muestra: ((923432427, 2, 12199, 'T6_SHOES_CLOTH_SET1', 4002, 1, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441689, 2, 177049, 'T6_ARMOR_LEATHER_SET2@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441821, 1, 63484, 'T4_SHOES_CLOTH_ROYAL@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6))
+[etl]   filas~ 17078736 muestra: ((923432427, 2, 12199, 'T6_SHOES_CLOTH_SET1', 4002, 1, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441689, 2, 177049, 'T6_ARMOR_LEATHER_SET2@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441821, 1, 63484, 'T4_SHOES_CLOTH_ROYAL@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6))
 [etl] tabla market_orders [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp'), ('updated_at_bin', 'int')]
-[etl]   filas~ 544670 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400))
+[etl]   filas~ 471433 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400))
 [etl] tabla market_orders_expired [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp')]
 [etl]   filas~ 0 muestra: ()
 [etl] tabla market_stats [('id', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('price_min', 'bigint'), ('price_max', 'bigint'), ('price_avg', 'decimal'), ('timestamp', 'timestamp')]
@@ -248,7 +248,7 @@ schema_migrations	0	0
 [etl] escrito docs/data/latest.json docs/data/market.json docs/data/report.md
 [names] 2379 nombres de 2583 ítems -> docs/data/names.json
 [...]
-[etl] índice https://www.albion-online-data.com/database/: 15541 bytes en 0.8s
+[etl] índice https://www.albion-online-data.com/database/: 15541 bytes en 0.5s
 [etl] https://www.albion-online-data.com/database/: 116 entradas; 4 db_backup; 78 market_history
 [etl]   db_backup: ('db_backup_2026-12-13T03_00_59.tgz', '13-Dec-2026 03:00', '218820767')
 [etl]   db_backup: ('db_backup_2026-12-14T03_00_56.tgz', '14-Dec-2026 03:00', '222377983')
@@ -261,17 +261,17 @@ schema_migrations	0	0
 [etl]   market_history: ('market_history_2026_06.sql.gz', '09-Dec-2026 12:26', '50543531')
 [etl]   otros: [('../', '', ''), ('backup/', '18-May-2024 14:27', '-'), ('%21README.txt', '18-May-2024 14:27', '933'), ('monthly_db_backup_2023-03.tgz', '18-May-2024 14:27', '1451631634'), ('monthly_db_backup_2023-04.tgz', '18-May-2024 14:27', '337674879'), ('monthly_db_backup_2023-05.tgz', '18-May-2024 14:27', '325744672'), ('monthly_db_backup_2023-06.tgz', '18-May-2024 14:27', '374976213'), ('monthly_db_backup_2023-07.tgz', '18-May-2024 14:27', '444488990'), ('monthly_db_backup_2023-08.tgz', '18-May-2024 14:27', '435653920'), ('monthly_db_backup_2023-09.tgz', '18-May-2024 14:27', '443617898'), ('monthly_db_backup_2023-10.tgz', '18-May-2024 14:27', '401605669'), ('monthly_db_backup_2023-11.tgz', '18-May-2024 14:27', '497230855'), ('monthly_db_backup_2024-01.tgz', '18-May-2024 14:27', '472581294'), ('monthly_db_backup_2024-02.tgz', '18-May-2024 14:27', '491627155'), ('monthly_db_backup_2024-04.tgz', '18-May-2024 14:27', '456789957')]
 [etl] $ df -h . && free -m || true
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   55G   91G  38% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   58G   87G  40% /
                total        used        free      shared  buff/cache   available
-Mem:           15700        1430       13474          46        1116       14270
+Mem:           15983        1559       13615          46        1136       14423
 Swap:           3071           0        3071
 [etl] descargando https://www.albion-online-data.com/database/db_backup_2026-12-16T03_01_25.tgz
 [etl] $ curl -fsSL --retry 3 --retry-delay 10 --connect-timeout 60 -A 'Mozilla/5.0 (X11; Linux x86_64) AlbionMarketIntel/1.0 (+github actions)' -o 'db_backup_2026-12-16T03_01_25.tgz' 'https://www.albion-online-data.com/database/db_backup_2026-12-16T03_01_25.tgz'
-[etl] descargado 211 MB en 15 s
+[etl] descargado 211 MB en 14 s
 [etl] $ df -h . || true
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   55G   91G  38% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   58G   87G  41% /
 [etl] miembros del tar: ['drwxr-xr-x root/root         0 2026-12-16 03:00 ./', '-rw-r--r-- root/root 1612781987 2026-12-16 03:00 ./backup_2026-12-16T03:00:39Z.sql'] ... total 2
 [etl] sentencias CREATE TABLE:
 32:CREATE TABLE `ar_internal_metadata` (
@@ -453,17 +453,17 @@ mysql: [Warning] Using a password on the command line interface can be insecure.
 VERSION()
 8.4.13-0ubuntu0.26.04.2
 [etl] $ (echo 'SET sql_log_bin=0; SET unique_checks=0; SET foreign_key_checks=0; SET time_zone="+00:00";'; tar -xOzf 'db_backup_2026-12-16T03_01_25.tgz' './backup_2026-12-16T03:00:39Z.sql' | python3 /home/runner/work/albion/albion/etl/build_report.py --filter 15) | mysql -h127.0.0.1 -P3306 -uroot -proot --protocol=tcp --max_allowed_packet=1G --force aodp 2>&1 | grep -v 'password on the command line' | head -n 60
-[etl] carga terminada en 384 s
+[etl] carga terminada en 652 s
 [etl] $ df -h . || true
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   60G   85G  42% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   64G   82G  44% /
 [etl] base de datos con las tablas: albion
 [etl] tablas y filas:
 TABLE_NAME	TABLE_ROWS	mb
 ar_internal_metadata	0	0
 gold_prices	73871	4
-market_history	16559607	1299
-market_orders	544670	57
+market_history	17078736	1324
+market_orders	471433	50
 market_orders_expired	0	0
 market_stats	0	0
 schema_migrations	0	0
@@ -473,9 +473,9 @@ schema_migrations	0	0
 [etl] tabla gold_prices [('id', 'bigint'), ('timestamp', 'timestamp'), ('price', 'int')]
 [etl]   filas~ 73871 muestra: ((1, datetime.datetime(2018, 1, 9, 23, 0), 6370000), (2, datetime.datetime(2018, 1, 9, 22, 0), 6420000), (3, datetime.datetime(2018, 1, 9, 21, 0), 6420000))
 [etl] tabla market_history [('id', 'bigint'), ('item_amount', 'bigint'), ('silver_amount', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('quality', 'tinyint'), ('timestamp', 'datetime'), ('aggregation', 'tinyint')]
-[etl]   filas~ 16559607 muestra: ((923432427, 2, 12199, 'T6_SHOES_CLOTH_SET1', 4002, 1, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441689, 2, 177049, 'T6_ARMOR_LEATHER_SET2@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441821, 1, 63484, 'T4_SHOES_CLOTH_ROYAL@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6))
+[etl]   filas~ 17078736 muestra: ((923432427, 2, 12199, 'T6_SHOES_CLOTH_SET1', 4002, 1, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441689, 2, 177049, 'T6_ARMOR_LEATHER_SET2@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6), (923441821, 1, 63484, 'T4_SHOES_CLOTH_ROYAL@1', 4002, 2, datetime.datetime(2026, 7, 1, 0, 0), 6))
 [etl] tabla market_orders [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp'), ('updated_at_bin', 'int')]
-[etl]   filas~ 544670 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400))
+[etl]   filas~ 471433 muestra: ((9619405, 'T7_ARMOR_GATHERER_WOOD@3', 1, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726971, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (14355003, 'T7_ARMOR_GATHERER_ORE@3', 2, 3, 10106, 1, 1, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2040726972, datetime.datetime(2025, 2, 1, 13, 21, 13), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400), (4735060, 'T7_BACKPACK_GATHERER_ROCK@1', 2, 1, 1263, 8, 8, 'request', datetime.datetime(2027, 1, 16, 1, 14, 39), 3003, 2041596825, datetime.datetime(2025, 2, 1, 20, 5, 52), datetime.datetime(2026, 12, 16, 1, 14, 39), None, 1797383400))
 [etl] tabla market_orders_expired [('albion_id', 'bigint'), ('item_id', 'varchar'), ('quality_level', 'tinyint'), ('enchantment_level', 'tinyint'), ('price', 'bigint'), ('initial_amount', 'int'), ('amount', 'int'), ('auction_type', 'varchar'), ('expires', 'timestamp'), ('location', 'smallint'), ('id', 'bigint'), ('created_at', 'timestamp'), ('updated_at', 'timestamp'), ('deleted_at', 'timestamp')]
 [etl]   filas~ 0 muestra: ()
 [etl] tabla market_stats [('id', 'bigint'), ('item_id', 'varchar'), ('location', 'smallint'), ('price_min', 'bigint'), ('price_max', 'bigint'), ('price_avg', 'decimal'), ('timestamp', 'timestamp')]

@@ -1,4 +1,4 @@
-# Albion Market Intel — informe diario (2026-12-16 05:03 UTC)
+# Albion Market Intel — informe diario (2026-12-16 20:18 UTC)
 Servidor Americas · datos hasta 2026-12-16T02:00:00 · 4835 ítems con ventas en 7 días
 
 ## Top 30 por unidades vendidas (7 días)
