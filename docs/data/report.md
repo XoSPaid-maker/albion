@@ -1,72 +1,72 @@
-# Albion Market Intel — informe diario (2026-12-24 17:47 UTC)
-Servidor Americas · datos hasta 2026-12-24T02:00:00 · 4370 ítems con ventas en 7 días
+# Albion Market Intel — informe diario (2026-12-25 17:48 UTC)
+Servidor Americas · datos hasta 2026-12-25T02:00:00 · 4463 ítems con ventas en 7 días
 
 ## Top 30 por unidades vendidas (7 días)
 
 | # | Ítem | Uds 7d | Plata 7d | Precio prom. | Donde más se vende | Más barato ahora | Más caro ahora | Mercado Negro compra | Tendencia |
 |--|--|--:|--:|--:|--|--|--|--:|--:|
-| 1 | `T4_RUNE` | 37.299.467 | 608.895.369 | 16 | Lymhurst (10.090.422) | Brecilien 5 | Caerleon 8 | — | +81.4% |
-| 2 | `T5_RUNE` | 18.983.686 | 696.438.098 | 37 | Lymhurst (4.644.989) | Brecilien 22 | Caerleon 42 | — | +16.5% |
-| 3 | `T4_SOUL` | 15.208.475 | 1.137.058.542 | 75 | Brecilien (3.895.946) | Brecilien 61 | Martlock 87 | — | -7.7% |
-| 4 | `T6_RUNE` | 10.404.448 | 1.468.670.558 | 141 | Brecilien (2.660.634) | Bridgewatch 115 | Caerleon 174 | — | -6.9% |
-| 5 | `T3_HIDE` | 9.401.206 | 889.494.267 | 95 | Bridgewatch (6.095.556) | Bridgewatch 78 | Caerleon 157 | — | -3.6% |
-| 6 | `T1_WOOD` | 7.922.996 | 252.712.203 | 32 | Lymhurst (3.779.944) | Fort Sterling 7 | Martlock 34 | — | -17.5% |
-| 7 | `T3_ORE` | 7.803.235 | 545.459.265 | 70 | Fort Sterling (5.667.817) | Bridgewatch 62 | Caerleon 187 | — | -15.5% |
-| 8 | `T5_SOUL` | 7.522.399 | 1.464.221.276 | 195 | Brecilien (2.127.108) | Bridgewatch 150 | Lymhurst 224 | — | -0.8% |
-| 9 | `T4_HIDE` | 6.269.751 | 769.222.512 | 123 | Bridgewatch (3.245.401) | Bridgewatch 106 | Martlock 134 | — | +1.1% |
-| 10 | `T4_RELIC` | 6.053.488 | 2.393.456.887 | 395 | Brecilien (2.424.817) | Caerleon 346 | Thetford 461 | — | -1.5% |
-| 11 | `T3_WOOD` | 4.768.494 | 448.891.423 | 94 | Lymhurst (3.283.468) | Brecilien 78 | Lymhurst 110 | — | -3.0% |
-| 12 | `T3_LEATHER` | 4.738.518 | 1.005.504.015 | 212 | Martlock (2.997.782) | Martlock 177 | Caerleon 337 | — | -12.8% |
-| 13 | `T1_FISHCHOPS` | 4.339.322 | 1.117.123.018 | 257 | Lymhurst (2.433.999) | Fort Sterling 258 | Martlock 300 | — | +9.5% |
-| 14 | `T2_HIDE` | 4.334.831 | 213.506.294 | 49 | Bridgewatch (3.506.380) | Bridgewatch 35 | Fort Sterling 189 | — | +0.0% |
-| 15 | `T3_FIBER` | 4.062.358 | 272.360.447 | 67 | Thetford (3.716.437) | Thetford 72 | Caerleon 150 | — | +8.1% |
-| 16 | `T1_CARROT` | 3.874.464 | 1.788.200.120 | 462 | Lymhurst (1.566.887) | Caerleon 427 | Fort Sterling 571 | — | -1.6% |
-| 17 | `T6_SOUL` | 3.810.693 | 2.451.567.930 | 643 | Brecilien (1.097.243) | Fort Sterling 595 | Caerleon 1.724 | — | +0.2% |
-| 18 | `T5_HIDE` | 3.799.019 | 2.313.578.262 | 609 | Bridgewatch (1.413.549) | Lymhurst 565 | Martlock 624 | — | -1.4% |
-| 19 | `T4_LEATHER` | 3.359.762 | 1.055.852.012 | 314 | Martlock (1.615.828) | Martlock 249 | Caerleon 461 | — | -7.1% |
-| 20 | `T4_WOOD` | 3.346.358 | 277.204.305 | 83 | Lymhurst (2.508.353) | Martlock 71 | Lymhurst 113 | — | -6.3% |
-| 21 | `T4_METALBAR` | 3.252.183 | 1.013.272.953 | 312 | Thetford (1.500.183) | Thetford 260 | Brecilien 409 | — | -4.1% |
-| 22 | `T3_ROCK` | 3.223.245 | 272.619.235 | 85 | Martlock (2.322.301) | Martlock 81 | Bridgewatch 110 | — | -4.1% |
-| 23 | `T5_RELIC` | 3.172.563 | 2.228.286.415 | 702 | Brecilien (1.052.542) | Brecilien 637 | Thetford 910 | — | -0.3% |
-| 24 | `T4_STONEBLOCK` | 2.948.920 | 806.510.178 | 273 | Fort Sterling (1.057.237) | Martlock 160 | Fort Sterling 253 | — | +96.5% |
-| 25 | `T3_STONEBLOCK` | 2.701.633 | 586.710.097 | 217 | Bridgewatch (1.820.391) | Martlock 190 | Brecilien 696 | — | -4.7% |
-| 26 | `T5_CABBAGE` | 2.671.488 | 1.207.478.725 | 452 | Thetford (980.220) | Fort Sterling 464 | Martlock 626 | — | +5.7% |
-| 27 | `T4_PLANKS` | 2.665.350 | 692.300.293 | 260 | Fort Sterling (1.232.238) | Lymhurst 214 | Caerleon 398 | — | -2.4% |
-| 28 | `T3_PLANKS` | 2.657.954 | 605.255.673 | 228 | Fort Sterling (1.616.896) | Fort Sterling 197 | Caerleon 340 | — | +3.1% |
-| 29 | `T8_PUMPKIN` | 2.636.351 | 1.126.761.313 | 427 | Lymhurst (1.480.096) | Lymhurst 412 | Thetford 650 | — | +5.0% |
-| 30 | `T2_LEATHER` | 2.518.265 | 110.178.078 | 44 | Martlock (1.953.145) | Lymhurst 22 | Caerleon 78 | — | -8.6% |
+| 1 | `T4_RUNE` | 37.534.356 | 586.760.065 | 16 | Brecilien (11.480.015) | Brecilien 5 | Caerleon 8 | — | +162.3% |
+| 2 | `T5_RUNE` | 18.568.072 | 699.125.558 | 38 | Brecilien (5.603.892) | Brecilien 19 | Caerleon 40 | — | +62.8% |
+| 3 | `T4_SOUL` | 15.368.212 | 1.106.265.907 | 72 | Brecilien (5.995.290) | Fort Sterling 68 | Brecilien 79 | — | +17.1% |
+| 4 | `T1_WOOD` | 10.871.367 | 322.537.272 | 30 | Lymhurst (4.538.269) | Fort Sterling 22 | Caerleon 37 | — | -7.9% |
+| 5 | `T6_RUNE` | 9.794.784 | 1.408.243.119 | 144 | Brecilien (2.711.780) | Fort Sterling 105 | Caerleon 220 | — | +1.3% |
+| 6 | `T3_HIDE` | 9.018.252 | 846.448.063 | 94 | Bridgewatch (6.066.522) | Lymhurst 85 | Martlock 111 | — | -7.2% |
+| 7 | `T4_HIDE` | 6.504.892 | 790.140.084 | 121 | Bridgewatch (3.259.124) | Lymhurst 92 | Martlock 155 | — | +0.4% |
+| 8 | `T3_ORE` | 6.460.521 | 447.232.663 | 69 | Fort Sterling (4.735.719) | Bridgewatch 69 | Thetford 86 | — | -8.1% |
+| 9 | `T5_SOUL` | 5.885.091 | 1.152.494.696 | 196 | Brecilien (1.587.855) | Fort Sterling 165 | Caerleon 285 | — | +12.0% |
+| 10 | `T4_RELIC` | 5.665.722 | 2.225.125.453 | 393 | Brecilien (2.340.969) | Caerleon 335 | Thetford 450 | — | +7.7% |
+| 11 | `T3_LEATHER` | 4.887.752 | 1.012.390.406 | 207 | Martlock (3.012.362) | Martlock 198 | Caerleon 323 | — | -5.4% |
+| 12 | `T3_WOOD` | 4.748.558 | 469.991.441 | 99 | Lymhurst (2.736.662) | Lymhurst 88 | Martlock 90 | — | -5.3% |
+| 13 | `T2_HIDE` | 4.506.766 | 221.011.782 | 49 | Bridgewatch (3.643.895) | Bridgewatch 39 | Fort Sterling 97 | — | -19.6% |
+| 14 | `T4_STONEBLOCK` | 4.388.711 | 1.116.615.813 | 254 | Bridgewatch (1.943.634) | Bridgewatch 164 | Fort Sterling 238 | — | -22.7% |
+| 15 | `T1_CARROT` | 4.022.194 | 1.850.875.644 | 460 | Lymhurst (1.773.858) | Brecilien 419 | Fort Sterling 519 | — | -0.1% |
+| 16 | `T5_HIDE` | 3.735.517 | 2.278.433.688 | 610 | Bridgewatch (1.453.303) | Lymhurst 561 | Martlock 623 | — | -3.6% |
+| 17 | `T4_LEATHER` | 3.690.902 | 1.149.277.174 | 311 | Martlock (1.748.856) | Martlock 262 | Caerleon 418 | — | -4.1% |
+| 18 | `T1_FISHCHOPS` | 3.496.667 | 914.473.035 | 262 | Lymhurst (1.823.030) | Lymhurst 260 | Lymhurst 260 | — | +7.1% |
+| 19 | `T6_SOUL` | 3.434.257 | 2.242.315.657 | 653 | Brecilien (1.106.359) | Fort Sterling 592 | Caerleon 1.645 | — | +3.1% |
+| 20 | `T3_FIBER` | 3.347.864 | 220.901.028 | 66 | Thetford (3.226.340) | Thetford 54 | Lymhurst 93 | — | +12.0% |
+| 21 | `T4_WOOD` | 3.144.437 | 257.626.892 | 82 | Lymhurst (2.124.333) | Lymhurst 70 | Bridgewatch 73 | — | -16.9% |
+| 22 | `T4_METALBAR` | 3.061.135 | 930.168.665 | 304 | Thetford (1.485.334) | Thetford 228 | Brecilien 406 | — | -1.0% |
+| 23 | `T5_RELIC` | 2.899.723 | 2.059.948.733 | 710 | Brecilien (881.716) | Fort Sterling 667 | Martlock 928 | — | +2.8% |
+| 24 | `T2_LEATHER` | 2.667.060 | 114.248.955 | 43 | Martlock (1.979.416) | Thetford 25 | Caerleon 80 | — | -3.0% |
+| 25 | `T3_ROCK` | 2.594.154 | 224.568.386 | 87 | Martlock (1.860.384) | Thetford 88 | Thetford 88 | — | -0.8% |
+| 26 | `T5_CABBAGE` | 2.515.612 | 1.141.686.606 | 454 | Thetford (803.903) | Thetford 447 | Caerleon 529 | — | +9.1% |
+| 27 | `T3_STONEBLOCK` | 2.500.775 | 542.947.460 | 217 | Bridgewatch (1.650.278) | Bridgewatch 183 | Lymhurst 223 | — | -7.2% |
+| 28 | `T8_PUMPKIN` | 2.477.025 | 1.061.199.391 | 428 | Lymhurst (1.468.446) | Brecilien 425 | Thetford 590 | — | +5.1% |
+| 29 | `T2_METALBAR` | 2.389.418 | 29.668.401 | 12 | Thetford (1.606.818) | Lymhurst 9 | Brecilien 399 | — | -2.8% |
+| 30 | `T3_PLANKS` | 2.346.247 | 535.348.283 | 228 | Fort Sterling (1.449.837) | Thetford 265 | Bridgewatch 287 | — | -4.4% |
 
 ## Top 30 por plata movida (7 días)
 
 | # | Ítem | Uds 7d | Plata 7d | Precio prom. | Donde más se vende | Más barato ahora | Más caro ahora | Mercado Negro compra | Tendencia |
 |--|--|--:|--:|--:|--|--|--|--:|--:|
-| 1 | `T4_SKILLBOOK_STANDARD` | 848.060 | 22.116.207.282 | 26.079 | Fort Sterling (189.491) | Thetford 24.179 | Caerleon 25.989 | — | +1.3% |
-| 2 | `UNIQUE_GVGTOKEN_GENERIC` | 1.332.081 | 13.032.317.412 | 9.783 | Lymhurst (343.308) | Thetford 8.999 | Caerleon 10.987 | — | +0.5% |
-| 3 | `T7_POTION_REVIVE` | 578.669 | 6.433.181.864 | 11.117 | Lymhurst (154.112) | Lymhurst 10.099 | Thetford 11.057 | — | -6.7% |
-| 4 | `QUESTITEM_TOKEN_AVALON` | 1.048.757 | 5.584.821.929 | 5.325 | Brecilien (261.157) | Brecilien 4.988 | Bridgewatch 6.780 | — | +4.3% |
-| 5 | `T8_MEAL_STEW@2` | 50.214 | 3.931.114.800 | 78.287 | Lymhurst (13.605) | Bridgewatch 72.000 | Martlock 109.956 | — | +1.8% |
-| 6 | `T8_MOUNT_MAMMOTH_TRANSPORT` | 13 | 3.469.999.675 | 266.923.052 | Fort Sterling (8) | — | — | — | — |
-| 7 | `T6_LEATHER` | 671.377 | 3.454.597.120 | 5.146 | Martlock (328.942) | Bridgewatch 5.094 | Caerleon 6.097 | — | -0.6% |
-| 8 | `TREASURE_RITUAL_RARITY3` | 159.757 | 3.452.114.017 | 21.609 | Lymhurst (54.953) | Lymhurst 21.981 | Caerleon 25.001 | — | -1.2% |
-| 9 | `T5_LEATHER` | 1.904.611 | 2.889.018.006 | 1.517 | Martlock (879.744) | Martlock 1.435 | Caerleon 1.797 | — | -15.1% |
-| 10 | `T8_POTION_CLEANSE` | 218.988 | 2.771.746.857 | 12.657 | Lymhurst (52.162) | Caerleon 11.282 | Lymhurst 13.461 | — | +5.9% |
-| 11 | `T8_LEATHER` | 73.145 | 2.764.295.223 | 37.792 | Martlock (31.893) | Martlock 35.916 | Fort Sterling 39.899 | — | -1.8% |
-| 12 | `T8_PLANKS` | 79.740 | 2.749.615.625 | 34.482 | Fort Sterling (43.418) | Lymhurst 34.443 | Caerleon 41.974 | — | -2.0% |
-| 13 | `T7_BAG_INSIGHT` | 16.347 | 2.581.037.728 | 157.891 | Black Market (10.321) | Brecilien 119.997 | Caerleon 158.687 | 159.138 | -0.6% |
-| 14 | `T6_BAG` | 53.023 | 2.580.631.377 | 48.670 | Black Market (35.739) | Brecilien 35.000 | Caerleon 54.967 | 54.352 | +1.5% |
-| 15 | `T6_SOUL` | 3.810.693 | 2.451.567.930 | 643 | Brecilien (1.097.243) | Fort Sterling 595 | Caerleon 1.724 | — | +0.2% |
-| 16 | `T4_RELIC` | 6.053.488 | 2.393.456.887 | 395 | Brecilien (2.424.817) | Caerleon 346 | Thetford 461 | — | -1.5% |
-| 17 | `T8_POTION_COOLDOWN` | 189.643 | 2.323.047.390 | 12.250 | Lymhurst (43.806) | Brecilien 11.497 | Bridgewatch 12.708 | — | +0.8% |
-| 18 | `T6_HIDE` | 1.534.232 | 2.318.082.605 | 1.511 | Bridgewatch (408.597) | Caerleon 1.331 | Martlock 1.570 | — | -4.6% |
-| 19 | `T5_HIDE` | 3.799.019 | 2.313.578.262 | 609 | Bridgewatch (1.413.549) | Lymhurst 565 | Martlock 624 | — | -1.4% |
-| 20 | `T5_RELIC` | 3.172.563 | 2.228.286.415 | 702 | Brecilien (1.052.542) | Brecilien 637 | Thetford 910 | — | -0.3% |
-| 21 | `T6_BAG_INSIGHT@1` | 20.321 | 2.209.226.186 | 108.716 | Black Market (17.406) | Thetford 78.477 | Caerleon 100.000 | 118.722 | +2.7% |
-| 22 | `T8_MEAL_STEW_AVALON` | 32.483 | 2.185.107.013 | 67.269 | Brecilien (9.201) | Lymhurst 62.796 | Caerleon 80.998 | — | -0.7% |
-| 23 | `T8_MEAL_STEW` | 463.252 | 2.142.788.714 | 4.626 | Lymhurst (100.790) | Lymhurst 4.107 | Brecilien 4.686 | — | -5.9% |
-| 24 | `T7_LEATHER` | 133.978 | 2.069.634.112 | 15.448 | Martlock (73.455) | Fort Sterling 14.795 | Caerleon 18.000 | — | -0.7% |
-| 25 | `T7_MOUNT_HUSKY_ADC` | 1.780 | 2.055.189.671 | 1.154.601 | Lymhurst (582) | Bridgewatch 1.149.491 | Lymhurst 1.277.690 | — | +1.8% |
-| 26 | `TREASURE_TRIBAL_RARITY3` | 90.295 | 2.044.111.668 | 22.638 | Lymhurst (32.316) | Thetford 22.518 | Bridgewatch 25.001 | — | -0.5% |
-| 27 | `T6_METALBAR` | 662.705 | 2.022.819.437 | 3.052 | Thetford (305.606) | Lymhurst 2.898 | Brecilien 4.851 | — | -3.0% |
-| 28 | `T7_BAG` | 15.105 | 2.022.390.819 | 133.889 | Black Market (13.141) | Bridgewatch 89.999 | Caerleon 129.999 | 142.719 | +2.0% |
-| 29 | `T8_MEAL_STEW@1` | 64.254 | 1.994.437.984 | 31.040 | Brecilien (23.582) | Lymhurst 27.996 | Caerleon 37.542 | — | -2.4% |
-| 30 | `T5_BAG` | 123.571 | 1.981.309.760 | 16.034 | Black Market (82.275) | Brecilien 10.897 | Caerleon 17.998 | 18.960 | -0.3% |
+| 1 | `T4_SKILLBOOK_STANDARD` | 814.498 | 21.308.998.121 | 26.162 | Lymhurst (195.074) | Brecilien 24.698 | Bridgewatch 25.963 | — | +2.8% |
+| 2 | `UNIQUE_GVGTOKEN_GENERIC` | 1.310.832 | 12.896.461.806 | 9.838 | Lymhurst (334.094) | Fort Sterling 9.484 | Brecilien 10.349 | — | +0.8% |
+| 3 | `T7_POTION_REVIVE` | 591.286 | 6.575.251.708 | 11.120 | Lymhurst (146.801) | Martlock 10.830 | Caerleon 13.000 | — | -1.4% |
+| 4 | `QUESTITEM_TOKEN_AVALON` | 1.095.801 | 5.851.420.734 | 5.340 | Brecilien (349.468) | Brecilien 5.067 | Caerleon 5.990 | — | +4.6% |
+| 5 | `T8_MOUNT_MAMMOTH_TRANSPORT` | 16 | 4.158.999.677 | 259.937.480 | Lymhurst (7) | — | — | — | — |
+| 6 | `TREASURE_RITUAL_RARITY3` | 177.495 | 3.812.143.095 | 21.477 | Lymhurst (47.166) | Martlock 21.167 | Caerleon 25.001 | — | -1.2% |
+| 7 | `T6_LEATHER` | 736.855 | 3.790.137.673 | 5.144 | Martlock (352.498) | Thetford 5.033 | Caerleon 6.398 | — | +1.0% |
+| 8 | `T8_MEAL_STEW@2` | 41.687 | 3.267.102.480 | 78.372 | Lymhurst (11.615) | Bridgewatch 77.089 | Martlock 109.956 | — | +3.2% |
+| 9 | `T5_LEATHER` | 1.984.414 | 2.973.917.966 | 1.499 | Martlock (932.754) | Martlock 1.433 | Caerleon 1.786 | — | -3.7% |
+| 10 | `T8_LEATHER` | 77.354 | 2.923.754.152 | 37.797 | Martlock (32.485) | Martlock 37.390 | Fort Sterling 39.896 | — | -1.4% |
+| 11 | `T7_BAG_INSIGHT` | 17.895 | 2.821.393.312 | 157.664 | Black Market (13.166) | Thetford 125.899 | Caerleon 140.000 | 166.716 | -3.0% |
+| 12 | `T6_BAG` | 56.857 | 2.805.258.742 | 49.339 | Black Market (41.469) | Lymhurst 19.233 | Caerleon 56.000 | 53.720 | +0.7% |
+| 13 | `T8_POTION_CLEANSE` | 218.444 | 2.779.459.960 | 12.724 | Lymhurst (52.046) | Brecilien 11.614 | Lymhurst 12.996 | — | +1.9% |
+| 14 | `T8_PLANKS` | 78.593 | 2.729.057.574 | 34.724 | Fort Sterling (37.259) | Fort Sterling 34.478 | Bridgewatch 36.480 | — | +1.3% |
+| 15 | `T6_HIDE` | 1.771.811 | 2.657.201.658 | 1.500 | Martlock (430.399) | Caerleon 1.387 | Fort Sterling 1.746 | — | -3.2% |
+| 16 | `T8_POTION_COOLDOWN` | 207.838 | 2.578.597.894 | 12.407 | Lymhurst (50.593) | Brecilien 11.485 | Bridgewatch 12.758 | — | +3.0% |
+| 17 | `T6_BAG@1` | 24.884 | 2.394.118.236 | 96.211 | Black Market (18.753) | Brecilien 76.980 | Caerleon 96.000 | 101.040 | -1.8% |
+| 18 | `T6_BAG_INSIGHT` | 30.878 | 2.370.019.874 | 76.754 | Black Market (28.688) | Thetford 60.898 | Caerleon 78.896 | 79.000 | +0.9% |
+| 19 | `T7_BAG` | 17.730 | 2.338.368.837 | 131.888 | Black Market (14.034) | Lymhurst 101.995 | Caerleon 129.998 | 142.719 | +1.8% |
+| 20 | `T5_HIDE` | 3.735.517 | 2.278.433.688 | 610 | Bridgewatch (1.453.303) | Lymhurst 561 | Martlock 623 | — | -3.6% |
+| 21 | `T6_SOUL` | 3.434.257 | 2.242.315.657 | 653 | Brecilien (1.106.359) | Fort Sterling 592 | Caerleon 1.645 | — | +3.1% |
+| 22 | `T4_RELIC` | 5.665.722 | 2.225.125.453 | 393 | Brecilien (2.340.969) | Caerleon 335 | Thetford 450 | — | +7.7% |
+| 23 | `T8_MEAL_STEW@1` | 71.354 | 2.175.242.676 | 30.485 | Lymhurst (24.894) | Bridgewatch 27.996 | Brecilien 31.000 | — | -4.0% |
+| 24 | `T6_BAG_INSIGHT@1` | 19.353 | 2.112.174.227 | 109.139 | Black Market (16.967) | Brecilien 77.990 | Thetford 97.944 | 119.985 | +1.8% |
+| 25 | `T7_LEATHER` | 136.423 | 2.098.085.418 | 15.379 | Martlock (77.056) | Martlock 14.892 | Caerleon 18.697 | — | -1.9% |
+| 26 | `T8_MEAL_STEW` | 455.370 | 2.075.429.381 | 4.558 | Lymhurst (115.376) | Bridgewatch 4.134 | Brecilien 4.629 | — | -6.8% |
+| 27 | `T5_RELIC` | 2.899.723 | 2.059.948.733 | 710 | Brecilien (881.716) | Fort Sterling 667 | Martlock 928 | — | +2.8% |
+| 28 | `T4_CAPEITEM_SMUGGLER@3` | 16.130 | 2.014.131.432 | 124.869 | Fort Sterling (5.070) | Fort Sterling 107.988 | Brecilien 119.995 | 64.449 | -2.8% |
+| 29 | `T5_BAG` | 124.859 | 2.011.146.999 | 16.107 | Black Market (82.445) | Brecilien 10.983 | Caerleon 18.940 | 19.276 | -0.1% |
+| 30 | `TREASURE_TRIBAL_RARITY3` | 89.502 | 2.003.153.096 | 22.381 | Lymhurst (27.383) | Lymhurst 22.624 | Brecilien 23.484 | — | +1.9% |
